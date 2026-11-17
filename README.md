@@ -1,62 +1,24 @@
-## Overview
-This repository is a personal lab for learning and practicing Infrastructure as Code (IaC) and IT automation.
+# Cloud Automation Lab — Planning Notes
 
-It includes experiments and learning materials related to:
+This is a personal workspace for experimenting with infrastructure automation. **At present, the repository is mainly a planning outline and does not contain deployable Terraform or Ansible implementations.**
 
-- Azure cloud automation
-- Ansible network automation
-- Terraform infrastructure provisioning
-- Microsoft 365 automation (PowerShell)
-- AI-assisted development workflows
+## Areas I'm exploring
 
----
+- Azure infrastructure provisioning with Terraform
+- Ansible for repeatable configuration management
+- PowerShell automation for Microsoft 365
+- Python scripting and infrastructure diagnostics
 
-## Goals
+## Active hands-on repositories
 
-The main goals of this project are:
+For concrete code, configuration and tests, please see:
 
-- Build hands-on experience with cloud and infrastructure automation
-- Practice real-world DevOps workflows using GitHub
-- Learn how to manage infrastructure as code
-- Explore AI-assisted coding (Codex / Claude / AI agents)
+- [Azure networking with Terraform](https://github.com/SunTao2022/terraform-network)
+- [Modular Azure compute and networking lab](https://github.com/SunTao2022/terraform-rewrite)
+- [Python infrastructure diagnostics](https://github.com/SunTao2022/devops-toolkit)
 
----
+## Next steps
 
-## Technologies
+Turn this outline into a documented lab with a clear architecture, input variables, reproducible setup, automated checks, and a cleanup procedure.
 
-- GitHub (version control & collaboration)
-- Terraform (Azure infrastructure provisioning)
-- Ansible (configuration automation)
-- PowerShell (Microsoft 365 management)
-- Azure (cloud platform)
-
----
-
-## Structure (future)
-
-This repository will gradually include:
-
-- `/terraform` → Azure infrastructure code
-- `/ansible` → network and server automation playbooks
-- `/powershell` → M365 automation scripts
-- `/docs` → architecture notes and diagrams
-
----
-
-## Notes
-
-This is a learning-focused project and will evolve over time as new technologies and automation workflows are added.
-
----
-
-## Author
-
-Tao Sun
-
-
-
-
-xxxxxx
-yyyyyy
-XXX
-XXXXXXX
+**Author:** [Tao Sun](https://www.linkedin.com/in/tao-sun-3437462b6/)
